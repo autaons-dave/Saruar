@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Расчёт начальной скорости</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <strong>Химия · Ферменты</strong>
+        <nav id="menu">
+            <a href="index.html">Главная</a>
+            <a href="formula.html">Уравнение</a>
+            <a href="example.html" class="active">Пример</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Расчёт начальной скорости</h1>
+        <p>Пусть V<sub>max</sub> = 60 мкмоль/мин и K<sub>M</sub> = 2 ммоль/л. Найдём начальную скорость при концентрации субстрата 4 ммоль/л.</p>
+        <p class="formula">v<sub>0</sub> = 60 · 4 / (2 + 4) = <strong>40 мкмоль/мин</strong></p>
+        <table>
+            <caption>Расчёт для разных концентраций субстрата</caption>
+            <tr><th>[S], ммоль/л</th><th>v<sub>0</sub>, мкмоль/мин</th><th>Доля V<sub>max</sub></th></tr>
+            <tr><td>1</td><td>20</td><td>1/3</td></tr>
+            <tr><td>2</td><td>30</td><td>1/2</td></tr>
+            <tr><td>4</td><td>40</td><td>2/3</td></tr>
+            <tr><td>10</td><td>50</td><td>5/6</td></tr>
+        </table>
+        <h2>Точки на кривой</h2>
+        <p>При [S] = 2 ммоль/л скорость равна половине предельной. Если удвоить концентрацию до 4 ммоль/л, скорость вырастет лишь с 30 до 40 мкмоль/мин.</p>
+        <video src="rate.webm" width="600" height="340" title="Как меняется начальная скорость реакции" controls></video>
+        <small><a href="rate.webm">Видео</a> создано с помощью ChatGPT для Saruar · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a></small>
+        <h2 id="sources">Источники</h2>
+        <p><a href="https://goldbook.iupac.org/terms/view/11546" target="_blank" rel="noopener">IUPAC Gold Book — уравнение Михаэлиса — Ментен</a>.</p>
+        <p>Числа в примере выбраны для расчёта. По ним построены таблица и график.</p>
+    </main>
+
+    <footer>
+        <br>
+        smtmmtmt
+    </footer>
+</body>
+</html>
